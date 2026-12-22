@@ -8,7 +8,7 @@ Building AI tooling and exploring low-resource language models
 
 I'm currently building AI solutions to improve development lifecycles and working on self hosted inference infrastructure, MCP tooling, and agentic workflows. My professional background is in web development across multiple insurance companies, where I built and maintained APIs and microservices using Spring Boot Java and TypeScript, with extensive work in AWS infrastructure.
 
-Now I'm focused on AI/ML with Python as my primary language. At Travelers, I work as an AI Engineer building the enterprise wide MCP registry and setting patterns for AI tooling and agentic workflows across the organization.
+Now I'm focused on AI/ML with Python as my primary language. At my day job, I work as an AI Engineer building the enterprise wide MCP registry and setting patterns for AI tooling and agentic workflows across the organization.
 
 I'm passionate about performant code and prioritize user value and experience above all else. I believe at my core that software should make users' lives better. That principle drives every technical decision I make. I'm moving toward more open source contributions, particularly in AI and low resource language research.
 
@@ -18,7 +18,7 @@ I'm passionate about performant code and prioritize user value and experience ab
 
 ### Sicilian Language Model Project
 
-I'm partnering with Camdemia Siciliana to create an open weight LLM that is fluent in Sicilian. This project is part of my MSCS thesis work at Georgia Tech and will be fully open source. The model weights, training datasets, and training methods will all be publicly available.
+I'm partnering with Sicilian organizations, researchers, linguists, and scholars to create an open weight LLM that is fluent in Sicilian. This project is part of my research at Georgia Tech and will be fully open source. The model weights, training datasets, and training methods will all be publicly available.
 
 My research focuses on training LLMs with sparse datasets, which is a critical challenge for low resource languages. I'm specifically working on identifying and recognizing culturally loaded terms in and between languages to enable more fluent translations. This is especially important for underrepresented languages where existing translation systems often miss cultural nuance.
 
